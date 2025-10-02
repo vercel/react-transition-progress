@@ -7,7 +7,8 @@ export default function Home() {
     <>
       <div className="m-10">
         <h1 className="mb-4 text-4xl font-semibold"><a href="https://github.com/timneutkens/react-transition-progress">react-transition-progress</a></h1>
-        <Link href="/slow">Go to artificially slow page</Link>
+        <Link href="/foo">Foo</Link><br />
+        <Link href="/bar">Bar</Link>
       </div>
       <div className="m-10">
         <h2 className="mb-2 text-2xl font-semibold">Client Component that calls slow action</h2>
